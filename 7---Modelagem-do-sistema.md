@@ -4,6 +4,8 @@
 
 Disponível para melhor visualização em: <br /> https://github.com/Gustavoarrod/Pack-things/blob/c79b4ededa0dbcbacf1e9bddc7009f8146beb238/Diagrama%20de%20casos%20de%20uso.png
 
+## Especificação de casos de uso
+
 
 
 ## Fluxo de Classes
