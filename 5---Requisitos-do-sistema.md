@@ -11,6 +11,6 @@
 | 7 | O técnico precisa realizar <br /> login com autenticação | RF |
 | 8 | O software devera conversar <br /> com o sistema de banco de dados <br /> (cadastramento de técnicos e clientes) | RNF | 
 | 9 | O software estará <br /> disponível em qualquer sístema <br /> operacional de desktops | RNF |
-| 10 | Região do cliente <br /> (para conserto residencial) | RF | 
-| 11 | Região do técnico <br /> (para conserto residencial) | RF | 
+| 10 | O cliente precisa informar <br /> a sua localização ao sistema <br /> (para conserto residencial) | RF | 
+| 11 | O técnico precisa informar <br /> a sua localização ao sistema <br /> (para conserto residencial) | RF | 
 
