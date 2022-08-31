@@ -12,6 +12,13 @@ Disponível para melhor visualização em: <br /> https://github.com/Gustavoarro
 
 ![abrirChamado3](https://user-images.githubusercontent.com/79479170/187568047-edb08f4e-26fa-4a6f-8323-84eaec1eefba.png)
 
+### Atendimento de pedido
+![RealizarServiço1](https://user-images.githubusercontent.com/79479170/187570808-b2262896-cc0c-46f1-b0b8-3ccbed99d16d.png)
+
+![realizarServiço2](https://user-images.githubusercontent.com/79479170/187570821-eb55cc5c-7c51-4b09-8821-9ff21198aeb7.png)
+
+![realizarServiço3](https://user-images.githubusercontent.com/79479170/187570828-9b9f9361-aaa9-4ce0-b1b6-b220c763ff62.png)
+
 ## Fluxo de Classes
 
 ![DiagramaClasses_PackThings](https://user-images.githubusercontent.com/79479170/187564365-e79cce52-5214-4859-8fbb-cb543954c22f.png)
