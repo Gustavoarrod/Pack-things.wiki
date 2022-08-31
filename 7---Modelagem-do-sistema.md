@@ -26,7 +26,7 @@ Disponível para melhor visualização em: <br /> https://github.com/Gustavoarro
 Disponível para melhor visualização em: <br /> https://github.com/Gustavoarrod/Pack-things/blob/main/ClassDiagram1.jpg
 
 
-## Diagrama de sequencia completo
+## Diagrama de sequencia 
 Realizar um conserto
 ![](https://github.com/Gustavoarrod/Pack-things/blob/21c0aefead0c09b7f61338db7cbf5d2c0ec1ef7a/Diagram%20de%20seq%20completo%20realizar%20conserto.png)
     
