@@ -8,7 +8,7 @@ Disponível para melhor visualização em: <br /> https://github.com/Gustavoarro
 
 ## Fluxo de Classes
 
-![](https://github.com/Gustavoarrod/Pack-things/blob/main/ClassDiagram1.jpg)
+![DiagramaClasses_PackThings](https://user-images.githubusercontent.com/79479170/187564365-e79cce52-5214-4859-8fbb-cb543954c22f.png)
 
 Disponível para melhor visualização em: <br /> https://github.com/Gustavoarrod/Pack-things/blob/main/ClassDiagram1.jpg
 
