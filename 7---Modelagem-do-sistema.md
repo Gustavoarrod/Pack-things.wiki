@@ -20,9 +20,9 @@ Disponível para melhor visualização em: <br /> https://github.com/Gustavoarro
 
 ## Diagrama sequencial inicial
 
-![](https://github.com/Gustavoarrod/Pack-things/blob/main/Diagrama%20sequencial%20inicial.jpeg)
+![](https://github.com/Gustavoarrod/Pack-things/blob/7bf21842fdc28d31b0917f01a048febc4c590371/Diagram%20de%20seq%20inicial%20tec%20realiza%20conserto.png)
 
-Disponível para melhor visualização em: <br /> https://github.com/Gustavoarrod/Pack-things/blob/main/Diagrama%20sequencial%20inicial.jpeg
+Disponível para melhor visualização em: <br /> https://github.com/Gustavoarrod/Pack-things/blob/7bf21842fdc28d31b0917f01a048febc4c590371/Diagram%20de%20seq%20inicial%20tec%20realiza%20conserto.png
 
 ## Diagrama sequencial completo
 
