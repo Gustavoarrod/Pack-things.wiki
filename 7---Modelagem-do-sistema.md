@@ -25,14 +25,14 @@ Disponível para melhor visualização em: <br /> https://github.com/Gustavoarro
 
 Disponível para melhor visualização em: <br /> https://github.com/Gustavoarrod/Pack-things/blob/main/ClassDiagram1.jpg
 
-## Diagrama sequencial inicial
+## Diagrama de sequencia inicial
 
 ![](https://github.com/Gustavoarrod/Pack-things/blob/7bf21842fdc28d31b0917f01a048febc4c590371/Diagram%20de%20seq%20inicial%20tec%20realiza%20conserto.png)
 
 Disponível para melhor visualização em: <br /> https://github.com/Gustavoarrod/Pack-things/blob/7bf21842fdc28d31b0917f01a048febc4c590371/Diagram%20de%20seq%20inicial%20tec%20realiza%20conserto.png
 
-## Diagrama sequencial completo
+## Diagrama de sequencia completo
 
-![](https://github.com/Gustavoarrod/Pack-things/blob/main/Diagrama%20sequencial%20completo.jpeg)
+![](https://github.com/Gustavoarrod/Pack-things/blob/21c0aefead0c09b7f61338db7cbf5d2c0ec1ef7a/Diagram%20de%20seq%20completo%20realizar%20conserto.png)
 
-Disponível para melhor visualização em: <br /> https://github.com/Gustavoarrod/Pack-things/blob/main/Diagrama%20sequencial%20completo.jpeg
+Disponível para melhor visualização em: <br /> https://github.com/Gustavoarrod/Pack-things/blob/21c0aefead0c09b7f61338db7cbf5d2c0ec1ef7a/Diagram%20de%20seq%20completo%20realizar%20conserto.png
